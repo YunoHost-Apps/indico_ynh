@@ -7,7 +7,7 @@ name = "Indico"
 description.en = "Feature-rich event management system"
 description.fr = "Système de gestion d'événements riche en fonctionnalités"
 
-version = "3.3.14~ynh6"
+version = "3.3.14~ynh7"
 
 maintainers = ["DeMiro5001"]
 
@@ -76,14 +76,14 @@ ram.runtime = "200M"
         autoupdate.strategy = "latest_github_tag"
     
         [resources.sources.uv]
-        amd64.url = "https://github.com/astral-sh/uv/releases/download/0.13.9/uv-x86_64-unknown-linux-gnu.tar.gz"
-        amd64.sha256 = "a7fbaff2b9a271d85c1bdb540941090fd1ce011797b4abeb48e4dcd39c2471d5"
-        arm64.url = "https://github.com/astral-sh/uv/releases/download/0.13.9/uv-aarch64-unknown-linux-gnu.tar.gz"
-        arm64.sha256 = "0797542018e541a9288855df555c8077eed06f7a47d206362030480e8ecc9f3d"
-        armhf.url = "https://github.com/astral-sh/uv/releases/download/0.13.9/uv-armv7-unknown-linux-gnueabihf.tar.gz"
-        armhf.sha256 = "8bd2ce216e6d3fe825ec0fde4532dea708964e8c419844d2ed8e9e7901a7a11e"
-        i386.url = "https://github.com/astral-sh/uv/releases/download/0.13.9/uv-i686-unknown-linux-gnu.tar.gz"
-        i386.sha256 = "ef1d3f7464e650d639f41f10130b2d9cb06d4171dd9778beb7f93a6d498812c5"
+        amd64.url = "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-x86_64-unknown-linux-gnu.tar.gz"
+        amd64.sha256 = "7102a7a85acbd33cd847451ead0b1e955ce28029e17ddb6bcc2bbc35f8fa2595"
+        arm64.url = "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-aarch64-unknown-linux-gnu.tar.gz"
+        arm64.sha256 = "491d65a789c851fd4c05d7bcd053086bcfd0c949f4bacf80dff267da2d2b16bc"
+        armhf.url = "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-armv7-unknown-linux-gnueabihf.tar.gz"
+        armhf.sha256 = "a5cabdcadc0f9e662c04510b36c21948f0e0cd34d66d0ee2ebc7aac5c503b6db"
+        i386.url = "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-i686-unknown-linux-gnu.tar.gz"
+        i386.sha256 = "c4d349ba7ea917e6d19a6128c5971413b76269ee0dc7d19f6aa36efd8fc60639"
         
         in_subdir = true
         
