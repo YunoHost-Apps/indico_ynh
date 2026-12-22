@@ -7,7 +7,7 @@ name = "Indico"
 description.en = "Feature-rich event management system"
 description.fr = "Système de gestion d'événements riche en fonctionnalités"
 
-version = "3.3.14~ynh7"
+version = "3.3.15~ynh1"
 
 maintainers = ["DeMiro5001"]
 
@@ -70,8 +70,8 @@ ram.runtime = "200M"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://github.com/indico/indico/archive/refs/tags/v3.3.14.tar.gz"
-        sha256 = "bf8778f8c90a92d07a88c895bd006f68200b1ea540b2df1b278ce49e0419eda6"
+        url = "https://github.com/indico/indico/archive/refs/tags/v3.3.15.tar.gz"
+        sha256 = "73f15d9564eefcc1dfc9311034f04a943182d66f54998d5f5658f3a2b16a0a1f"
     
         autoupdate.strategy = "latest_github_tag"
     
